@@ -175,7 +175,7 @@ function App() {
 
             <div className="social-row">
               <a
-                href="https://github.com/your-username"
+                href="https://github.com/sushantdhapare007"
                 target="_blank"
                 rel="noreferrer"
               >
@@ -453,7 +453,7 @@ function App() {
 
               <a
               className="button primary"
-              href="https://mail.google.com/mail/?view=cm&fs=1&to=sushantdhapare7499@gmail.com"
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=sushantd7499@gmail.com"
               target="_blank"
               rel="noopener noreferrer"
             >
