@@ -165,7 +165,7 @@ function App() {
 
               <a
               className="button primary"
-              href="/resume.pdf"
+              href="/Sushant_Dhapare_resume.pdf"
               download="Sushant_Dhapare_resume.pdf"
             >
               <Download size={17} />
